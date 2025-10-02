@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChibiStyle3D</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1e1e1e;
+      color: #f0f0f0;
+      text-align: center;
+      padding: 50px;
+    }
+    a {
+      color: #00d4ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.2em;
+      margin-bottom: 40px;
+    }
+    .button {
+      display: inline-block;
+      padding: 15px 30px;
+      margin: 10px;
+      background-color: #6f00ff;
+      color: white;
+      border-radius: 8px;
+      font-size: 1em;
+      transition: background-color 0.3s;
+    }
+    .button:hover {
+      background-color: #9a33ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to ChibiStyle3D</h1>
+  <p>Check out my work and projects!</p>
+
+  <a href="https://github.com/houseofsarddinnah/ChibiStyle3D" class="button">View Repo</a>
+  <a href="#" class="button">Other Link</a>
+</body>
+</html>
+
